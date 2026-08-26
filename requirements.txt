@@ -1,0 +1,4 @@
+# Unica dependencia externa del proyecto.
+# La interfaz grafica usa Tkinter y los graficos se dibujan sobre un Canvas,
+# por lo que no se requiere Flask, Django, matplotlib ni ningun otro paquete.
+pymongo>=4.0
